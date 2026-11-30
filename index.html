@@ -1,570 +1,520 @@
-<!DOCTYPE html>
-<html lang="en-us">
+<!doctype html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta https-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="theme" content="hugo-academic">
-  <meta name="generator" content="Hugo 0.55.6" />
+  <title>Vikram Singh, humanoids and physical AI</title>
+  <meta name="description" content="Vikram Singh is Staff Engineer and Product Lead for Lens and Humanoid at Sereact in Stuttgart. Explore his work, from EEG signals to humanoids, as an interactive map.">
   <meta name="author" content="Vikram Singh">
-  <meta name="description" content="visi00003@stud.uni-saarland.de">
+  <meta name="theme-color" content="#0A0C17">
+  <link rel="canonical" href="https://vsingh1998.github.io/">
 
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Vikram Singh, humanoids and physical AI">
+  <meta property="og:description" content="Humanoids, robot data and physical AI in production. Explore how my work connects.">
+  <meta property="og:url" content="https://vsingh1998.github.io/">
+  <meta property="og:image" content="https://vsingh1998.github.io/img/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
 
-  <!-- <meta property='og:title' content='Title of the article'/> -->
-  <meta property='og:image' content='/img/Vikram.png'/>
-  <meta property='og:description' content='Personal Portfolio'/>
-  <!-- <meta property='og:url' content='//www.vsingh1998.github.io'/> -->
-,
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/img/icon.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/fonts/martian-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/site.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="/js/cloud.js" defer></script>
+  <script src="/js/hero.js" defer></script>
+  <script src="/js/robots.js" defer></script>
+  <script src="/js/map.js" defer></script>
+  <script src="/js/flight.js" defer></script>
+  <script src="/js/portrait.js" defer></script>
 
-  <link rel="stylesheet" href="/css/highlight.min.css">
-  <link rel="stylesheet" href="/css/bootstrap.min.css">
-  <link rel="stylesheet" href="/css/font-awesome.min.css">
-  <link rel="stylesheet" href="/css/academicons.min.css">
-  <link rel="stylesheet" href="//fonts.googleapis.com/css?family=Lato:400,700|Merriweather|Roboto+Mono">
-  <link rel="stylesheet" href="/css/hugo-academic.css">
-  
-
-  <link rel="alternate" href="https://vsingh1998.github.io/index.xml" type="application/rss+xml" title="Vikram Singh">
-  <link rel="feed" href="https://vsingh1998.github.io/index.xml" type="application/rss+xml" title="Vikram Singh">
-
-  <link rel="icon" type="image/png" href="/img/icon.png">
-  <link rel="apple-touch-icon" type="image/png" href="/img/apple-touch-icon.png">
-
-  <link rel="canonical" href="https://vsingh1998.github.io">
-
-  
-
-  <title>Vikram Singh</title>
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Vikram Singh",
+    "jobTitle": "Staff Engineer and Product Lead, Lens and Humanoid",
+    "worksFor": { "@type": "Organization", "name": "Sereact", "url": "https://sereact.ai" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Stuttgart", "addressCountry": "DE" },
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "Saarland University" },
+      { "@type": "CollegeOrUniversity", "name": "Aligarh Muslim University" }
+    ],
+    "url": "https://vsingh1998.github.io/",
+    "image": "https://vsingh1998.github.io/img/vikram-singh.jpg",
+    "sameAs": ["https://www.linkedin.com/in/vsingh1998/", "https://github.com/vsingh1998"]
+  }
+  </script>
 </head>
-<body id="top">
+<body>
+  <a class="skip" href="#map">Skip to the map</a>
 
-<nav class="navbar navbar-default navbar-fixed-top" id="navbar-main">
-  <div class="container">
-
-    
-    <div class="navbar-header">
-      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse"
-              data-target=".navbar-collapse" aria-expanded="false">
-        <span class="sr-only">Toggle navigation</span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-        <span class="icon-bar"></span>
-      </button>
-      <a class="navbar-brand" href="/">Vikram Singh</a>
-    </div>
-
-    
-    <div class="collapse navbar-collapse" id="#navbar-collapse-1">
-
-      
-      <ul class="nav navbar-nav navbar-right">
-        
-        <li class="nav-item"><a href="/#top">Home</a></li>
-        
-        <li class="nav-item"><a href="/#publications">Publications</a></li>
-        
-        <li class="nav-item"><a href="/#teaching">Projects</a></li>
-
-        <li class="nav-item"><a href="/#awards">Awards</a></li>
-        
+  <header class="topbar">
+    <a class="brand" href="#top">
+      <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <rect width="64" height="64" rx="14" fill="#121421"/>
+              <rect x="24" y="44" width="14" height="14" fill="#363A54"/>
+              <rect x="9" y="8" width="42" height="40" rx="15" fill="#181A2A" stroke="#D6DEE7" stroke-width="3.5"/>
+              <rect x="26" y="18" width="29" height="17" rx="8.5" fill="#08090F" stroke="#D6DEE7" stroke-width="3"/>
+              <rect x="42" y="24" width="9" height="5" rx="2.5" fill="#4FD1F2"/>
+              <circle cx="19" cy="31" r="5" fill="#4FD1F2"/>
+      </svg>
+      <span>Vikram Singh</span>
+    </a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#map">Map</a></li>
+        <li><a href="#path">Path</a></li>
+        <li class="nav-optional"><a href="#datasheet">Datasheet</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="/resources/Vikram_CV.pdf">CV</a></li>
       </ul>
+    </nav>
+  </header>
 
-    </div>
-  </div>
-</nav>
-
-
-
-<span id="homepage" style="display: none"></span>
-
-
-
-
-  
-  
-  
-
-
-
-<section id="bio" class="home-section">
-  <div class="container">
-
-    <div class="row" itemprop="author" itemscope itemtype="https://schema.org/Person">
-      <div class="col-xs-12 col-md-4">
-        <div id="profile">
-
-          
-          <div class="portrait" itemprop="image"
-               style="background-image: url('/img/Vikram.png');">
+  <main id="top">
+    <!-- ============================================================ HERO: the point-cloud robot -->
+    <section class="hero" aria-labelledby="name">
+      <canvas class="hero__cloud" data-cloud aria-hidden="true"></canvas>
+      <div class="hero__grab" data-grab aria-hidden="true"></div>
+      <div class="hero__inner wrap">
+        <h1 class="hero__name" id="name"><span>Vikram</span> <span>Singh</span></h1>
+        <div class="hero__foot">
+          <div class="views views--foot" role="group" aria-label="How the robot is drawn">
+            <span class="views__label" aria-hidden="true">View</span>
+            <button type="button" class="views__btn" data-view="lidar" aria-pressed="true">Lidar</button>
+            <button type="button" class="views__btn" data-view="depth" aria-pressed="false">Depth</button>
+            <button type="button" class="views__btn" data-view="parts" aria-pressed="false">Parts</button>
+            <span class="views__note" data-view-note aria-live="polite">coloured by height</span>
           </div>
-          
-
-          <div class="portrait-title">
-            <h2 itemprop="name">Vikram Singh</h2>
-            <h3 itemprop="jobTitle">visi00003@stud.uni-saarland.de</h3>
-            <h3 itemprop="worksFor">Saarland University</h3>
+          <p class="hero__hint hint" aria-hidden="true"><span class="hint__hover">Drag the robot to spin it, click to ping it.</span><span class="hint__touch">Drag the robot to spin it, tap to ping it.</span></p>
+          <p class="hero__role">Staff Engineer and Product Lead for humanoids and physical AI at <a href="https://sereact.ai">Sereact</a> in Stuttgart. I take robots from customer sites to production.</p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#map" data-wave>Explore the map</a>
+            <a class="btn" href="/resources/Vikram_CV.pdf">Download CV</a>
           </div>
-
-          <ul class="social-icon" aria-hidden="true">
-            
-            
-            <li>
-              <a href="https://drive.google.com/file/d/1ClS6sxlKyjlcn4s8jX5j2vPCGZ5ePkBK/view?usp=sharing", target="_blank">
-                <i class="fa fa-file-pdf-o big-icon"></i>
-              </a>
-            </li>
-            
-            
-            <li>
-              <a href="https://github.com/vsingh1998", target="_blank">
-                <i class="fa fa-github big-icon"></i>
-              </a>
-            </li>
-            
-            
-            <li>
-              <a href="//twitter.com/VikramVerma11", target="_blank">
-                <i class="fa fa-twitter big-icon"></i>
-              </a>
-            </li>
-            
-            
-            <li>
-              <a href="https://www.linkedin.com/in/vsingh1998/", target="_blank">
-                <i class="fa fa-linkedin big-icon"></i>
-              </a>
-            </li>
-            
-            
-            <!-- <li>
-              <a href="https://www.facebook.com/vikram.verma.925/", target="_blank">
-                <i class="fa fa-facebook big-icon"></i>
-              </a>
-            </li> -->
-            
+          <ul class="hero__links">
+            <li><a href="https://www.linkedin.com/in/vsingh1998/">LinkedIn</a></li>
+            <li><a href="https://github.com/vsingh1998">GitHub</a></li>
+            <li><a href="mailto:vikramverma1997@gmail.com">Email</a></li>
           </ul>
-
         </div>
       </div>
+      <div class="hero__hud">
+          <div class="views" role="group" aria-label="How the robot is drawn">
+            <span class="views__label" aria-hidden="true">View</span>
+            <button type="button" class="views__btn" data-view="lidar" aria-pressed="true">Lidar</button>
+            <button type="button" class="views__btn" data-view="depth" aria-pressed="false">Depth</button>
+            <button type="button" class="views__btn" data-view="parts" aria-pressed="false">Parts</button>
+            <span class="views__note" data-view-note aria-live="polite">coloured by height</span>
+          </div>
+        <p class="hero__caption hint" aria-hidden="true"><span class="hint__hover">A live point cloud. It reaches for your cursor: drag to spin it, click to ping it.</span><span class="hint__touch">A live point cloud. Drag sideways to spin it, tap to ping it.</span></p>
+      </div>
+    </section>
 
-      <div class="visible-sm visible-xs"></div>
+    <!-- ============================================================ MAP: skills, work and places -->
+    <section class="explore" id="map" aria-labelledby="map-title">
+      <div class="wrap">
+        <h2 class="section-title" id="map-title">The map</h2>
+        <p class="section-lede">Eleven skills, twenty projects and ten places, and every connection between them. Select anything to light up its thread and read about it.</p>
 
-      <div class="col-xs-12 col-md-8" itemprop="description">
-
-        
-
-<h1 id="biography">Biography</h1>
-
-<p>Greetings! I am currently a student at <a href = "https://www.uni-saarland.de/en/home.html" target = "_blank">Saarland University</a>, pursuing Master of Science in Visual Computing. Moreover, I am a 2020 Electrical Engineering graduate from <a href="https://amu.ac.in/deansoffaculty.jsp?did=8004&lid=00principal.jsp?did=10147" target="_blank">Zakir Husain College of Engineering and Technology, Aligarh Muslim University, India</a> and was a member of the <a href="https://www.amu.ac.in/amucentre.jsp?did=10234" target="_blank">Centre for Interdisciplinary Biomedical and Human Factors Engineering </a> directed by <a href="https://www.amu.ac.in/dshowfacultydata.jsp?did=31&eid=3111" target="_blank">Professor Yusuf Uzzaman Khan</a>. 
-
-<p>My main interests lie at the intersection of Signal and Image Processing, Computer Vision, Machine Learning, Deep Learning, and Biomedical Image Computing with a focus on advancing medical technologies and improving healthcare systems. I have hands-on experience with a variety of different computer vision projects in both industry and academia. Before joining Saarland University, I worked as a Data Science Research Intern at <a href='https://www.onwardhealth.ai/', target="blank">Onward Health</a>, India. There, I developed deep learning models for the multi-class segmentation of positive and negative cells in Ki67 and ER/PR stained breast immunohistochemistry (IHC) images to assist pathologists and radiologists in doing breast cancer diagnosis and prognosis.</p>
-
-<!-- Apart from my academic pursuits, I like to spend my time looking at the world [through a camera](https://www.flickr.com/photos/124486773@N04/), playing the guitar or developing any application that could help the community or just automate my work! Thanks to my parents, I also get to spend my time doing [philanthropic work](https://www.savitreefoundation.org). -->
-
-
-        
+        <div class="map" data-map>
+          <div class="map__bar">
+            <div class="search">
+              <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M10.5 10.5L14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <label class="sr-only" for="map-search">Search skills, projects and places</label>
+              <input id="map-search" data-search-input type="search" role="combobox" aria-expanded="false" aria-controls="map-results" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search skills, projects, places">
+              <kbd class="search__key" aria-hidden="true">/</kbd>
+              <ul class="search__results" id="map-results" data-search-results role="listbox" aria-label="Search results" hidden></ul>
+            </div>
+            <ul class="legend" aria-label="Legend">
+              <li><span class="glyph glyph--skill" aria-hidden="true"></span>Skills</li>
+              <li><span class="glyph glyph--work" aria-hidden="true"></span>Work</li>
+              <li><span class="glyph glyph--place" aria-hidden="true"></span>Places</li>
+            </ul>
+          </div>
+          <div class="map__scroll" data-scroll>
+            <div class="map__stage" data-stage tabindex="0" role="group" aria-label="Map of skills, work and places. Arrow keys move along connections, Enter opens the write-up."></div>
+          </div>
+          <article class="reader" data-reader aria-live="polite">
+            <div class="reader__main">
+              <div class="reader__top">
+                <p class="reader__meta"><span class="glyph glyph--work" aria-hidden="true"></span><span class="reader__type">Work</span><span>Sereact</span></p>
+              </div>
+              <h3 class="reader__title">Humanoid program</h3>
+              <p class="reader__lede">I own Sereact’s humanoid program end to end: use cases, hardware strategy, requirements, roadmap and engineering delivery.</p>
+              <p class="reader__links"><a href="#humanoids">See it on the path</a></p>
+            </div>
+            <div class="reader__side">
+              <ul class="reader__points">
+                <li>Use cases for shelf replenishment, picking and returns, including for the world’s largest furniture retailer and one of the largest grocery retailers (names under NDA)</li>
+                <li>A proof of concept with 10 humanoids and 10 AMRs at a customer site, navigating on 3D maps of the entire store</li>
+                <li>Tasks include box cutting and lifting loads from 1 to 40 kg</li>
+              </ul>
+            </div>
+          </article>
+          <p class="sr-only" aria-live="polite" data-live></p>
         </div>
+      </div>
+    </section>
 
+    <!-- ============================================================ PATH -->
+    <section class="path" id="path" aria-labelledby="path-title">
+      <div class="wrap">
+        <h2 class="section-title" id="path-title">The path</h2>
+        <p class="section-lede">From EEG signals in Aligarh to humanoids in Stuttgart. One cloud of points becomes each machine in turn as you scroll. Pick a robot to jump to its part of the story.</p>
       </div>
 
-      <div class = "row">
-        
-        <table class = 'about-edu'>
-            <tr>
-              
-              
-              <td align="center" width="16%" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">
-                <a href="https://amu.ac.in/deansoffaculty.jsp?did=8004&lid=00"><img src = "/img/amu.png" width="40%"></a>
-              </td>
-              
-              <td align="center" width="16%" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">
-                <a href="https://www.iitd.ac.in/"><img src = "/img/iitd.png" width="40%"></a>
-              </td>
-              
-              <td align="center" width="16%" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">
-                <a href="https://www.amu.ac.in/amucentre.jsp?did=10234"><img src = "/img/amu.png" width="40%"></a>
-              </td>
-              
-              <td align="center" width="16%" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">
-                <a href="https://www.uqtr.ca/"><img src = "/img/uqtr.jpg" width="40%"></a>
-              </td>
+      <div class="lineup-wrap">
+        <ol class="lineup">
+          <!-- Signals: EEG bot -->
+          <li style="--i:0">
+            <a href="#signals">
+              <canvas class="lineup__cloud" data-model="signals" aria-hidden="true"></canvas>
+              <span class="lineup__label"><span class="lineup__name">Signals</span> <span class="lineup__year">2016</span></span>
+            </a>
+          </li>
+          <!-- Pixels: camera bot -->
+          <li style="--i:1">
+            <a href="#pixels">
+              <canvas class="lineup__cloud" data-model="pixels" aria-hidden="true"></canvas>
+              <span class="lineup__label"><span class="lineup__name">Pixels</span> <span class="lineup__year">2020</span></span>
+            </a>
+          </li>
+          <!-- Roads: autonomous car -->
+          <li style="--i:2">
+            <a href="#roads">
+              <canvas class="lineup__cloud" data-model="roads" aria-hidden="true"></canvas>
+              <span class="lineup__label"><span class="lineup__name">Roads</span> <span class="lineup__year">2023</span></span>
+            </a>
+          </li>
+          <!-- Arms: industrial arm holding a parcel -->
+          <li style="--i:3">
+            <a href="#arms">
+              <canvas class="lineup__cloud" data-model="arms" aria-hidden="true"></canvas>
+              <span class="lineup__label"><span class="lineup__name">Arms</span> <span class="lineup__year">2025</span></span>
+            </a>
+          </li>
+          <!-- Humanoids: walking humanoid -->
+          <li style="--i:4">
+            <a href="#humanoids">
+              <canvas class="lineup__cloud" data-model="humanoids" aria-hidden="true"></canvas>
+              <span class="lineup__label"><span class="lineup__name">Humanoids</span> <span class="lineup__year">now</span></span>
+            </a>
+          </li>
+        </ol>
+        <div class="floor" aria-hidden="true"></div>
+      </div>
 
-              <td align="center" width="16%" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">
-                <a href="https://www.onwardhealth.ai/"><img src = "/img/onward_assist.png" width="40%"></a>   
-              
-              
-            </tr>
+      <div class="path__inner">
+        <div class="pathstage" aria-hidden="true">
+          <div class="pathstage__pin">
+            <canvas class="pathstage__cloud" data-path-cloud></canvas>
+            <div class="pathstage__text" data-stage-text>
+              <p class="era__name" data-stage-name>Signals</p>
+              <p class="era__when" data-stage-when>2016 to 2020, Aligarh</p>
+              <p class="era__summary" data-stage-summary>Electrical engineering at Aligarh Muslim University. My first models read EEG signals; by graduation I was segmenting medical images.</p>
+            </div>
+          </div>
+        </div>
+        <div class="lane" aria-hidden="true">
+          <div class="amr">
+            <svg viewBox="0 0 40 40" focusable="false">
+              <rect x="1" y="12" width="6" height="16" rx="2" fill="#08090F" stroke="#4FD1F2" stroke-width="2"/>
+              <rect x="33" y="12" width="6" height="16" rx="2" fill="#08090F" stroke="#4FD1F2" stroke-width="2"/>
+              <rect x="5" y="3" width="30" height="34" rx="8" fill="#121421" stroke="#4FD1F2" stroke-width="2.5"/>
+              <circle cx="20" cy="16" r="6" fill="#4FD1F2"/>
+              <path d="M13 27l7 5 7-5" fill="none" stroke="#4FD1F2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+        </div>
 
-            <tr>
-                
-                
-                <td align="center" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">B.Tech, Electrical Engineering<br>ZHCET, AMU<br>2016 - 2020</td>
-                
-                <td align="center" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">Research Intern<br>IIT Delhi<br>Summer 2018</td>
-                
-                <td align="center" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">Undergraduate Researcher<br>CIBHFE, AMU<br>2018 - 2020</td>
-                
-                <td align="center" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">Research Intern<br>Université du Québec à Trois-Rivières<br>Summer 2019</td>
+        <!-- ---------------------------------------------------- Era 1 -->
+        <section class="era" id="signals" data-era="signals" aria-labelledby="signals-title">
+          <div class="stage">
+            <div class="stage__head">
+              <div class="stage__title">
+                <h3 class="era__name" id="signals-title">Signals</h3>
+                <p class="era__when">2016 to 2020, Aligarh</p>
+              </div>
+            </div>
+            <p class="era__summary">Electrical engineering at Aligarh Muslim University. My first models read EEG signals; by graduation I was segmenting medical images.</p>
+          </div>
 
-                <td align="center" style = "vertical-align: middle; background-color: rgba(255, 255, 255, 1)">Research Intern<br>Onward Assist<br>Summer 2020</td>
-                
-          </tr>
-              
+          <ol class="stations">
+            <li class="station">
+              <p class="station__when"><time datetime="2016">2016</time></p>
+              <h4 class="station__title">Aligarh Muslim University</h4>
+              <p class="station__meta">B.Tech. Electrical Engineering, ZHCET</p>
+              <p>Graduated in 2020 with a grade of 1.3 on the German scale. Undergraduate researcher at the Centre for Interdisciplinary Biomedical and Human Factors Engineering, and a merit scholarship in 2019 for ranking among the top three of 76 students.</p>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2018">2018</time></p>
+              <h4 class="station__title">IIT Delhi</h4>
+              <p class="station__meta">Summer research fellow, GIPEDI programme</p>
+              <p>One of 25 students in India selected for the programme. Built a vision-based smart parking system that finds occupied slots and the nearest free space in a parking lot.</p>
+              <ul class="station__links"><li><a href="https://github.com/vsingh1998/smart-parking-system">Code</a></li></ul>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2019">2019</time></p>
+              <h4 class="station__title">First paper: seizure detection from EEG</h4>
+              <p class="station__meta">ICSPC 2019, IEEE Xplore</p>
+              <p>Sequential segmentation of EEG signals for epileptic seizure detection using machine learning, with Z. K. Ahmad and Y. U. Khan.</p>
+              <ul class="station__links">
+                <li><a href="https://ieeexplore.ieee.org/document/8976487">Paper</a></li>
+                <li><a href="https://github.com/vsingh1998/epileptic-seizure-detection">Code</a></li>
+              </ul>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2019">2019</time></p>
+              <h4 class="station__title">Université du Québec à Trois-Rivières</h4>
+              <p class="station__meta">Mitacs Globalink research intern, Canada</p>
+              <p>Correlation-based offline signature verification on 60 feature points, 6% more accurate than using 30 or 12. The same year I was one of 50 students in India selected for the Khorana Program for Scholars.</p>
+              <ul class="station__links"><li><a href="https://github.com/vsingh1998/handwritten-signatures-extraction-and-verification">Code</a></li></ul>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2020">2020</time></p>
+              <h4 class="station__title">Bachelor thesis: oral lesion segmentation</h4>
+              <p class="station__meta">Aligarh Muslim University</p>
+              <p>A U-Net with an EfficientNet-B3 backbone that segments oral buccal mucosa lesions, reaching a Dice score of 0.759.</p>
+              <ul class="station__links">
+                <li><a href="https://github.com/vsingh1998/oral-lesion-segmentation">Code</a></li>
+                <li><a href="https://drive.google.com/file/d/1FI_eDGM7VBKL1raAwhg860ctoD7zht_I/view">Thesis</a></li>
+              </ul>
+            </li>
+          </ol>
+        </section>
+
+        <!-- ---------------------------------------------------- Era 2 -->
+        <section class="era" id="pixels" data-era="pixels" aria-labelledby="pixels-title">
+          <div class="stage">
+            <div class="stage__head">
+              <div class="stage__title">
+                <h3 class="era__name" id="pixels-title">Pixels</h3>
+                <p class="era__when">2020 to 2023, Hyderabad and Saarbrücken</p>
+              </div>
+            </div>
+            <p class="era__summary">Deep learning on medical images, from pathology slides to brain MRI, alongside a master’s in visual computing.</p>
+          </div>
+
+          <ol class="stations">
+            <li class="station">
+              <p class="station__when"><time datetime="2020">2020</time></p>
+              <h4 class="station__title">Onward Assist, Hyderabad</h4>
+              <p class="station__meta">Data science research intern</p>
+              <p>Segmented Ki67 and ER/PR stained whole-slide images for breast-cancer diagnosis. A U-Net with an EfficientNet-B3 backbone raised the F-score by 9%, and CycleGAN stain normalisation generalised 40% better to unseen data.</p>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2021">2021</time></p>
+              <h4 class="station__title">Saarland University, Saarbrücken</h4>
+              <p class="station__meta">M.Sc. Visual Computing, 2021 to 2024, grade 1.4</p>
+              <p>Course projects included generative image inpainting with a global layer, at 3× fewer parameters and 2× fewer FLOPs for similar quality, and semi-supervised image classification on CIFAR.</p>
+              <ul class="station__links">
+                <li><a href="https://github.com/vsingh1998/HLCV_project">Inpainting code</a></li>
+                <li><a href="https://drive.google.com/file/d/1NEf8IY18Vt8YxH9Klowqc6qMlaEh25dt/view">Inpainting report</a></li>
+                <li><a href="https://github.com/vsingh1998/NNTI_CV_project">Semi-supervised code</a></li>
+              </ul>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2022">2022</time></p>
+              <h4 class="station__title">DFKI, Saarbrücken</h4>
+              <p class="station__meta">Research assistant, German Research Center for Artificial Intelligence</p>
+              <p>Detected brain metastases in 3D MRI, comparing YOLOv3 and Faster R-CNN, and built an end-to-end detection pipeline that radiologists validated.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- ---------------------------------------------------- Era 3 -->
+        <section class="era" id="roads" data-era="roads" aria-labelledby="roads-title">
+          <div class="stage">
+            <div class="stage__head">
+              <div class="stage__title">
+                <h3 class="era__name" id="roads-title">Roads</h3>
+                <p class="era__when">2023 to 2025, Leonberg, Wolfsburg and Munich</p>
+              </div>
+            </div>
+            <p class="era__summary">Perception for autonomous driving at Bosch and Volkswagen, then vision-language-action models at DFKI.</p>
+          </div>
+
+          <ol class="stations">
+            <li class="station">
+              <p class="station__when"><time datetime="2023">2023</time></p>
+              <h4 class="station__title">Robert Bosch, Leonberg</h4>
+              <p class="station__meta">Computer vision intern</p>
+              <p>Anchor- and row-based road-edge detection with multi-label classification of road-edge styles for autonomous driving: 5% higher mAP.</p>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2023-12">Dec 2023</time></p>
+              <h4 class="station__title">Volkswagen Group, Wolfsburg</h4>
+              <p class="station__meta">Master thesis, Dec 2023 to Oct 2024</p>
+              <p>Entropy-based learned feature compression and knowledge distillation with CLIP and SigLIP losses for SegFormer and MaskFormer: 3× fewer FLOPs and 2× fewer parameters at the same accuracy.</p>
+              <ul class="station__links"><li><a href="https://drive.google.com/file/d/1BVmd8O6FTAa8XcmsQypCehjdhG-yYm8E/view">Thesis</a></li></ul>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2024">2024</time></p>
+              <h4 class="station__title">Aileen Health, Munich</h4>
+              <p class="station__meta">Computer vision engineer</p>
+              <p>An AWS data pipeline for DICOM breast-cancer imaging, and diffusion models for cancer-progression analysis.</p>
+            </li>
+            <li class="station">
+              <p class="station__when"><time datetime="2025">2025</time></p>
+              <h4 class="station__title">DFKI, Saarbrücken</h4>
+              <p class="station__meta">Research assistant</p>
+              <p>Vision-language and vision-language-action models for end-to-end autonomous driving. Benchmarked OmniDrive, DriveVLM and Senna for real-world deployment.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- ---------------------------------------------------- Era 4 -->
+        <section class="era" id="arms" data-era="arms" aria-labelledby="arms-title">
+          <div class="stage">
+            <div class="stage__head">
+              <div class="stage__title">
+                <h3 class="era__name" id="arms-title">Arms</h3>
+                <p class="era__when">2025, Stuttgart</p>
+              </div>
+            </div>
+            <p class="era__summary">Manipulation in production at Sereact: picking, placing, dual-arm returns, and the data that trains our robot foundation model.</p>
+          </div>
+
+          <ol class="stations">
+            <li class="station">
+              <p class="station__when"><time datetime="2025-04">Apr 2025</time></p>
+              <h4 class="station__title">Sereact, Stuttgart</h4>
+              <p class="station__meta">Computer Vision Engineer, then Senior Robotics Engineer from November 2025</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">AI pick and place</h4>
+              <p>Implemented the dynamic placing algorithm and 3D bounding-box estimation for Sereact’s pick-and-place solution, improving systems in production.</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">Dual-arm returns</h4>
+              <p>Core contributor to Sereact’s dual-arm product for returns handling, now rolling out to 100+ stations across Zalando sites: site visits, solution definition, control and training Cortex models.</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">Neo Cortex</h4>
+              <p>Created the data platform behind Sereact’s Cortex robot foundation model: data review, augmentation and subtask labelling in one place, connected directly to model training.</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">Handheld data capture</h4>
+              <p>In-house bimanual grippers with wrist and head cameras, per-wrist visual-inertial SLAM at 2–3&nbsp;cm median error and a gripper-opening keypoint model at 0.23° median error, exporting LeRobot datasets. About 1,000 demonstrations collected, with processing per recording cut from 70 to 8 minutes.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- ---------------------------------------------------- Era 5 -->
+        <section class="era" id="humanoids" data-era="humanoids" aria-labelledby="humanoids-title">
+          <div class="stage">
+            <div class="stage__head">
+              <div class="stage__title">
+                <h3 class="era__name" id="humanoids-title">Humanoids</h3>
+                <p class="era__when">Now, Stuttgart</p>
+              </div>
+            </div>
+            <p class="era__summary">Humanoids for retail and logistics, owned end to end: customer sites, hardware, teleoperation, control and delivery.</p>
+          </div>
+
+          <ol class="stations">
+            <li class="station">
+              <p class="station__when"><time datetime="2026-07">Jul 2026</time></p>
+              <h4 class="station__title">Staff Engineer and Product Lead, Lens and Humanoid</h4>
+              <p class="station__meta">Sereact, Stuttgart</p>
+              <p>I own the humanoid program and Sereact Lens across product and engineering, and lead the teams that build them.</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">Humanoid program</h4>
+              <p>Use cases for shelf replenishment, picking and returns, including for the world’s largest furniture retailer and one of the largest grocery retailers. Customer discovery and site visits, requirements, roadmap and on-site delivery.</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">10 humanoids and 10 AMRs</h4>
+              <p>A proof of concept at a customer site, with 3D maps of the entire store for navigation. Tasks include box cutting and lifting loads from 1 to 40&nbsp;kg.</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">Hardware scouting in China</h4>
+              <p>Led a sourcing trip across 30+ vendors and benchmarked hands (Wuji, Sharpa, BrainCo) and humanoids (Galbot, AgiBot, Unitree, Astribot) hands-on to choose our stack.</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">Whole-body teleoperation and control</h4>
+              <p>Built whole-body teleoperation for humanoids from bipedal to wheeled, and trained Cortex for whole-body control, running on the robot.</p>
+            </li>
+            <li class="station is-undated">
+              <h4 class="station__title">Sereact Lens</h4>
+              <p>50+ units in production at 10+ customers, with a focus on stability. Built Lens Mirror, which benchmarks models on each customer’s data so model changes are judged on measured performance.</p>
+            </li>
+            <li class="station station--end">
+              <p class="station__when">Next stop</p>
+              <h4 class="station__title">Your robot?</h4>
+              <p>If you are building humanoids or putting physical AI into production, I would like to hear about it. <a href="#contact">Get in touch</a></p>
+            </li>
+          </ol>
+        </section>
+      </div>
+    </section>
+
+    <!-- ============================================================ DATASHEET -->
+    <section class="sheet" id="datasheet" aria-labelledby="datasheet-title">
+      <div class="sheet__inner wrap">
+        <div class="sheet__head">
+          <h2 class="section-title" id="datasheet-title">Datasheet</h2>
+          <p class="section-lede">Skills and education on one page.</p>
+        </div>
+
+        <div class="sheet__grid">
+          <table class="spec">
+            <caption>Capabilities</caption>
+            <tbody>
+              <tr><th scope="row">Product</th><td>Customer discovery and site visits, requirements and specs, roadmaps, hardware and competitor benchmarking, supplier evaluation and negotiation, team leadership</td></tr>
+              <tr><th scope="row">Robotics and AI</th><td>Humanoids, dexterous hands, dual-arm manipulation, whole-body control, teleoperation, robot foundation models (VLA), 3D perception, data platforms for physical AI</td></tr>
+              <tr><th scope="row">Engineering</th><td>Python, C++, PyTorch, ROS, Docker, Git, AWS, GCP</td></tr>
+              <tr><th scope="row">Agentic AI</th><td>AI coding agents (Claude Code), LLM agents and tool use (MCP), multi-agent workflows, rapid prototyping with agents</td></tr>
+              <tr><th scope="row">Languages</th><td>English (fluent), Hindi (native), German (basic)</td></tr>
+            </tbody>
           </table>
-        
+
+          <table class="spec">
+            <caption>Education</caption>
+            <tbody>
+              <tr><th scope="row">M.Sc. Visual Computing</th><td>Saarland University, 2021 to 2024, grade 1.4 (German scale)</td></tr>
+              <tr><th scope="row">B.Tech. Electrical Engineering</th><td>Aligarh Muslim University, 2016 to 2020, grade 1.3 (German scale)</td></tr>
+            </tbody>
+          </table>
+        </div>
       </div>
-    
-    
-    </div>
+    </section>
 
-</section>
-
-
-
-
-
-
-<section id="publications" class="home-section">
-  <div class="container">
-
-    <div class="row" style="margin: 2em 0">
-      
-      <div class="col-xs-0 col-md-4"></div>
-      <div class="col-xs-12 col-md-8">  
-        <h1>Publications</h1>
-      </div>  
-      
-      
-
-      
-        <ul class="fa-ul">
-           
-            <div class="row" style="margin: 1em 0">
-              <div class="col-xs-0 col-md-4">
-                
-                <span>
-    <a href="https://vsingh1998.github.io/publication/detection-relevance/"> 
-        <img class="pub-img" src="https://vsingh1998.github.io/img/sequence.png" >
-        </img>
-    </a>
-</span>              
-              </div>
-              <div class="col-xs-12 col-md-8">
-                
-                <li itemscope itemtype="https://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-
-  <span itemprop="name">Sequential Segmentation of EEG Signals for Epileptic Seizure Detection using Machine Learning</span>
-  <div class="pub-list-item" itemscope itemtype="https://schema.org/CreativeWork">
-    <div class="pub-authors" itemprop="author">
-      
-      <a href='https://www.linkedin.com/in/zkahmad/'>Zeba Karin Ahmad</a>, <b>Vikram Singh</b>, <a href='https://www.amu.ac.in/dshowfacultydata.jsp?did=31&eid=3111'>Yusuf Uzzaman Khan</a>
-      
-    </div>
-    <div class="pub-publication">
-      
-      IEEE Explore 2019
-      
-    </div>
-    <p>
-
-
-
-<a class="btn btn-primary btn-outline btn-xs" href="https://vsingh1998.github.io/publication/detection-relevance/">
-  Details
-</a>
-
-
-<a class="btn btn-primary btn-outline btn-xs" href="https://ieeexplore.ieee.org/document/8976487", target="_blank">
-  PDF
-</a>
-
-</p>
-  </div>
-</li>
-
-              </div>
+    <!-- ============================================================ CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="contact__inner">
+          <figure class="contact__figure">
+            <div class="contact__portrait" data-portrait tabindex="0" aria-label="Portrait of Vikram Singh. Hover or focus to see the photo.">
+              <img class="contact__photo" src="/img/vikram-singh.jpg" width="720" height="720" alt="Portrait of Vikram Singh" loading="lazy" decoding="async">
+              <canvas class="contact__dots" aria-hidden="true"></canvas>
             </div>
-           
-            <div class="row" style="margin: 1em 0">
-              <div class="col-xs-0 col-md-4">
-                
-                <span>
-    <a href="https://vsingh1998.github.io/publication/colorsails/"> 
-        <img class="pub-img" src="https://vsingh1998.github.io/img/lesion.png" >
-        </img>
-    </a>
-</span>              
-              </div>
-              <div class="col-xs-12 col-md-8">
-                
-                <li itemscope itemtype="https://schema.org/CreativeWork">
-  <i class="fa-li fa fa-file-text-o pub-icon" aria-hidden="true"></i>
-
-  <span itemprop="name">Extraction of Oral Buccal Mucosa Lesions: An Image Processing Challenge</span>
-  <div class="pub-list-item" itemscope itemtype="https://schema.org/CreativeWork">
-    <div class="pub-authors" itemprop="author">
-      
-      <b>Vikram Singh</b>, <a href='https://www.linkedin.com/in/zkahmad/'>Zeba Karin Ahmad</a>, <a href='https://www.amu.ac.in/dshowfacultydata.jsp?did=31&eid=3111'>Yusuf Uzzaman Khan</a>
-      
-    </div>
-    <div class="pub-publication">
-      
-      JTACON 2020 (to appear)
-      
-    </div>
-    <p>
-
-
-
-<a class="btn btn-primary btn-outline btn-xs" href="https://vsingh1998.github.io/publication/colorsails/">
-  Details
-</a>
-
-<!--
-<a class="btn btn-primary btn-outline btn-xs" href="https://arxiv.org/pdf/1806.02918.pdf">
-  PDF
-</a>
--->
-
-</p>
-  </div>
-</li>
-
-
-              </div>
-            </div>
-                    
-        </ul>
-      
-
-      <div class="col-xs-12 col-md-12 section-heading">
-        
-        
+            <figcaption class="contact__hint">Scanned like everything else here. Hover for the photo.</figcaption>
+          </figure>
+          <div class="contact__text">
+            <h2 class="section-title" id="contact-title">Get in touch</h2>
+            <p>For roles, collaborations or questions about humanoids, robot data and getting physical AI into production, write to me.</p>
+            <p class="contact__mail"><a href="mailto:vikramverma1997@gmail.com">vikramverma1997@gmail.com</a></p>
+            <ul class="contact__links">
+              <li><a href="https://www.linkedin.com/in/vsingh1998/">LinkedIn</a></li>
+              <li><a href="https://github.com/vsingh1998">GitHub</a></li>
+              <li><a href="/resources/Vikram_CV.pdf">CV (PDF)</a></li>
+            </ul>
+          </div>
+        </div>
+        <footer class="foot">
+          <p>© 2026 Vikram Singh</p>
+          <p><a href="#top">Back to the top</a></p>
+        </footer>
       </div>
-    
-    </div>
-
-  </div>
-</section>
-
-
-
-  
-  
-  
-
-
-
-
-
-
-  
-  
-  
-
-
-
-
-
-
-  
-  
-  
-
-
-
-<section
-  id="teaching"
-  class="home-section">
-  <div class="container">
-    <div class="row">
-      <div class="col-xs-0 col-md-4 section-heading"></div>
-      <div class="col-xs-12 col-md-8 section-heading">
-        <h1>Projects</h1>
-        
-      </div>
-      <div class="col-xs-0 col-md-1"></div>
-      <div class="col-xs-12 col-md-11">
-        
-
-<h3 id="">Semantic Segmentation of Oral Buccal Mucosa Lesions using U-Net Convolutional
-  Neural Network
-
-<a class="btn btn-primary btn-outline btn-xs" href="https://github.com/vsingh1998/oral-lesion-segmentation", target="_blank">
-    Code
-</a>
-<a class="btn btn-primary btn-outline btn-xs" href="https://drive.google.com/file/d/1FI_eDGM7VBKL1raAwhg860ctoD7zht_I/view?usp=sharing", target="_blank">
-    Thesis
-</a></h3>
-
-<ul>
-  <li>Working on the classification of the oral cancer to identify whether the segmented lesion is
-    malignant or benign.</li>
-  <li>Developed a U-Net based convolutional neural network using EfficientNetb3 as backbone for
-    the task of segmentation of oral lesions.</li>
-  <li>Developed an image processing algorithm to segment the marked oral buccal lesions from digital
-    pictures of oral cavity and generated a corresponding binary mask to use it as a ground truth.</li>
-</ul>
-
-
-
-<h3 id="">Handwritten Signatures Extraction and Verification using Image Processing
-<a class="btn btn-primary btn-outline btn-xs" href="https://github.com/vsingh1998/handwritten-signatures-extraction-and-verification", target="_blank">
-  Code 
-</a></h3>
-
-<ul>
-  <li>Designed a correlation based off-line signature verification system.</li>
-  <li>Developed an image processing based algorithm to extract the signatures from personal identifi-
-    cation cards like social insurance cards, driving licenses, and health insurance cards issued by the
-    Government of Canada.</li>
-  <li>Subsequently, the signatures were authenticated by calculating the correlation between the extracted
-      features.</li>
-</ul>
-
-
-<h3 id="">Sequential Segmentation of EEG Signals for Epileptic Seizure Detection using Machine
-  Learning
-<a class="btn btn-primary btn-outline btn-xs" href="https://github.com/vsingh1998/epileptic-seizure-detection", target="_blank">
-    Code 
-</a></h3>
-  <ul>
-    <li>Developed a method to ease the burden of intractable seizures by the automatic recognition of
-      interictal epileptiform activity in the intracerebral EEG of epileptic patients.</li>
-    <li>Proposed sequential segmentation of EEG followed by feature extraction and selection by PCA.</li>
-    <li>Classification implementing different classifiers and evaluated using 10-fold cross validation.</li>
-  </ul>
-
-
-<h3 id="">Smart Parking System
-<a class="btn btn-primary btn-outline btn-xs" href="https://github.com/vsingh1998/smart-parking-system", target="_blank">
-  Code 
-</a></h3>
-  <ul>
-    <li>Developed a system to determine the vehicle occupancy and nearest vacant space in a parking
-      lot that updates driver in real-time</li>
-    <li>Used optical character recognition to recognise the slot labels and display them on the screen.</li>
-    <li>Successfully designed and implemented in MATLAB on a model prototype.</li>
-  </ul>
-
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
-
-
-
-
-
-
-
-<section
-  id="awards"
-  class="home-section">
-  <div class="container">
-    <div class="row">
-      <div class="col-xs-0 col-md-4 section-heading"></div>
-      <div class="col-xs-12 col-md-8 section-heading">
-        <h1>Awards</h1>
-        
-      </div>
-      <div class="col-xs-0 col-md-1"></div>
-      <div class="col-xs-12 col-md-11">
-        
-
-<h3 id="">Globalink Research Internship 2019, MITACS</h3>
-<p>Selected for the prestigious Globalink Research Internship to participate in a 12-week research
-  in Interdisciplinary Research Laboratory in Imaging and Combinatorics at University of Quebec,
-  Trois Rivieres, Canada.</p>
-
-<h3 id="">Khorana Program for Scholars 2019, IUSSTF</h3>
-<p>Selected among the top 50 students from India for the prestigious Khorana Program for Scholars
-  to pursue research internship at Boston University, Boston, USA.</p>
-
-<h3 id="">Merit-based scholarship 2019, Aligarh Muslim University</h3>
-<p>Awarded a scholarship from the university for continuously ranking among the top three students
-  in the class of 76 students of Electrical Engineering.</p>
-
-<h3 id="">Global Internship Program in Engineering Design and Innovation (GIPEDI), 2018</h3>
-<p>Selected among the top 25 students from India for the prestigious GIPEDI Program to pursue
-  research internship at Indian Institute of Technology Delhi, India.</p>
-
-
-
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
-
-<footer class="site-footer">
-  <div class="container">
-    <p class="powered-by">
-
-      &copy; 2020 Vikram Singh &middot; 
-
-      Powered by the <a href="https://github.com/gcushen/hugo-academic" target="_blank">Academic
-      theme</a> for <a href="https://gohugo.io" target="_blank">Hugo</a>.
-
-      <span class="pull-right" aria-hidden="true">
-        <a href="#" id="back_to_top">
-          <span class="button_icon">
-            <i class="fa fa-chevron-up fa-2x"></i>
-          </span>
-        </a>
-      </span>
-
-    </p>
-  </div>
-</footer>
-
-    <script src="//cdnjs.cloudflare.com/ajax/libs/gsap/1.18.4/TweenMax.min.js"></script>
-    <script src="//cdnjs.cloudflare.com/ajax/libs/gsap/latest/plugins/ScrollToPlugin.min.js"></script>
-    <script src="/js/jquery-1.12.3.min.js"></script>
-    <script src="/js/bootstrap.min.js"></script>
-    <script src="/js/hugo-academic.js"></script>
-    
-
-    
-    <script>
-        (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-        (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-        m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-        })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
-        ga('create', 'UA-53775284-5', 'auto');
-        ga('send', 'pageview');
-
-         
-        var links = document.querySelectorAll('a');
-        Array.prototype.map.call(links, function(item) {
-            if (item.host != document.location.host) {
-                item.addEventListener('click', function() {
-                    var action = item.getAttribute('data-action') || 'follow';
-                    ga('send', 'event', 'outbound', action, item.href);
-                });
-            }
-        });
-    </script>
-    
-
-    
-    <script src="//cdnjs.cloudflare.com/ajax/libs/highlight.js/9.3.0/highlight.min.js"></script>
-    <script>hljs.initHighlightingOnLoad();</script>
-
-    
-    
-    <script type="text/x-mathjax-config">
-        MathJax.Hub.Config({ tex2jax: { inlineMath: [['$','$'], ['\\(','\\)']] } });
-    </script>
-    <script async src="//cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_CHTML"></script>
-    
-
-  </body>
+    </section>
+  </main>
+  <canvas class="flight" data-flight aria-hidden="true"></canvas>
+</body>
 </html>
